@@ -1,0 +1,70 @@
+---
+manufacturer: Arista
+model: DCS-7289R3AM-BND-D-F
+slug: arista-dcs-7289r3am-bnd-d-f
+part_number: DCS-7289R3AM-BND-D-F
+u_height: 4
+is_full_depth: true
+airflow: front-to-rear
+comments: 'Arista 7289R3A modular bundle/chassis SKU. Model the installed supervisor, switch card, line cards, power supplies, and fans as separate module types.'
+module-bays:
+  - name: Supervisor 1
+    label: Supervisor
+    position: '1'
+  - name: Linecard 2
+    label: Line Card
+    position: '2'
+  - name: Linecard 3
+    label: Line Card
+    position: '3'
+  - name: Linecard 4
+    label: Line Card
+    position: '4'
+  - name: Linecard 5
+    label: Line Card
+    position: '5'
+  - name: Linecard 6
+    label: Line Card
+    position: '6'
+  - name: Linecard 7
+    label: Line Card
+    position: '7'
+  - name: Linecard 8
+    label: Line Card
+    position: '8'
+  - name: Linecard 9
+    label: Line Card
+    position: '9'
+  - name: Linecard 10
+    label: Line Card
+    position: '10'
+  - name: Switchcard 1
+    label: Switch Card
+    position: Switchcard1
+  - name: PSU 1
+    label: Power Supply
+    position: PSU1
+  - name: PSU 2
+    label: Power Supply
+    position: PSU2
+  - name: PSU 3
+    label: Power Supply
+    position: PSU3
+  - name: PSU 4
+    label: Power Supply
+    position: PSU4
+  - name: Fan 1
+    label: Fan Module
+    position: Fan1
+  - name: Fan 2
+    label: Fan Module
+    position: Fan2
+  - name: Fan 3
+    label: Fan Module
+    position: Fan3
+  - name: Fan 4
+    label: Fan Module
+    position: Fan4
+  - name: Fan 5
+    label: Fan Module
+    position: Fan5
